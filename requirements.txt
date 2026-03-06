@@ -1,0 +1,11 @@
+dash
+dash-bootstrap-components
+pandas
+numpy
+scipy
+plotly
+scikit-learn
+matplotlib
+wordcloud
+vaderSentiment
+gunicorn
